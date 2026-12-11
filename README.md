@@ -33,13 +33,11 @@ The application provides textual similarity scores, skill coverage analysis, mis
 - Scikit-learn
 
 ## Project Structure
-
+```
 ResumeMatch/
-│
 ├── backend/
 │   ├── main.py
 │   └── requirements.txt
-│
 ├── frontend/
 │   ├── src/
 │   │   ├── components/
@@ -47,15 +45,15 @@ ResumeMatch/
 │   │   └── App.css
 │   ├── package.json
 │   └── ...
-│
 ├── .gitignore
 └── README.md
+```
 
 ## Installation and Setup
 
 ### 1. Clone the repository
 
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/ShreyabhiD200/ResumeMatch.git
 
 cd ResumeMatch
 
